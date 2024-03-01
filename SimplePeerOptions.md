@@ -19,7 +19,7 @@ Configuration options for the RTCPeerConnection.
 
 #### Defined in
 
-[src/index.ts:23](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L23)
+[src/index.ts:23](https://github.com/FFGFlash/SimplePeer/blob/7f0da5c/src/index.ts#L23)
 
 ___
 
@@ -33,4 +33,4 @@ If 0 is provided then never give up the connection.
 
 #### Defined in
 
-[src/index.ts:29](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L29)
+[src/index.ts:29](https://github.com/FFGFlash/SimplePeer/blob/7f0da5c/src/index.ts#L29)
