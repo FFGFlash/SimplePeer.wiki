@@ -19,9 +19,17 @@
 
 • **add-stream**: (`name`: `string`, `stream`: `MediaStream`) => `void`
 
+Fired when a MediaStream is received.
+
+**`Param`**
+
+**`Param`**
+
 #### Type declaration
 
 ▸ (`name`, `stream`): `void`
+
+Fired when a MediaStream is received.
 
 ##### Parameters
 
@@ -36,7 +44,7 @@
 
 #### Defined in
 
-[src/index.ts:358](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L358)
+[src/index.ts:453](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L453)
 
 ___
 
@@ -44,9 +52,15 @@ ___
 
 • **channel-state-change**: (`state`: `RTCDataChannelState`) => `void`
 
+Fired when the signaling channel's readyState changes.
+
+**`Param`**
+
 #### Type declaration
 
 ▸ (`state`): `void`
+
+Fired when the signaling channel's readyState changes.
 
 ##### Parameters
 
@@ -60,7 +74,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:354](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L354)
+[src/index.ts:428](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L428)
 
 ___
 
@@ -68,9 +82,15 @@ ___
 
 • **connection-state-change**: (`state`: `RTCPeerConnectionState`) => `void`
 
+Fired when the RTCPeerConnection's connectionState changes.
+
+**`Param`**
+
 #### Type declaration
 
 ▸ (`state`): `void`
+
+Fired when the RTCPeerConnection's connectionState changes.
 
 ##### Parameters
 
@@ -84,7 +104,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:357](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L357)
+[src/index.ts:446](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L446)
 
 ___
 
@@ -92,9 +112,15 @@ ___
 
 • **data-channel**: (`channel`: `RTCDataChannel`) => `void`
 
+Fired when a RTCDataChannel is created or received.
+
+**`Param`**
+
 #### Type declaration
 
 ▸ (`channel`): `void`
+
+Fired when a RTCDataChannel is created or received.
 
 ##### Parameters
 
@@ -108,7 +134,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:355](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L355)
+[src/index.ts:434](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L434)
 
 ___
 
@@ -116,9 +142,15 @@ ___
 
 • **ice-connection-state-change**: (`state`: `RTCIceConnectionState`) => `void`
 
+Fired when the RTCPeerConnection's iceConnectionState changes.
+
+**`Param`**
+
 #### Type declaration
 
 ▸ (`state`): `void`
+
+Fired when the RTCPeerConnection's iceConnectionState changes.
 
 ##### Parameters
 
@@ -132,7 +164,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:360](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L360)
+[src/index.ts:465](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L465)
 
 ___
 
@@ -140,9 +172,15 @@ ___
 
 • **remove-stream**: (`id`: `string`) => `void`
 
+Fired when a received MediaStream is removed.
+
+**`Param`**
+
 #### Type declaration
 
 ▸ (`id`): `void`
+
+Fired when a received MediaStream is removed.
 
 ##### Parameters
 
@@ -156,7 +194,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:359](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L359)
+[src/index.ts:459](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L459)
 
 ___
 
@@ -164,9 +202,15 @@ ___
 
 • **signal**: (`signal`: [`PeerSignal`](../wiki/Exports#peersignal)) => `void`
 
+Fired when a signal can't be transported internally via the signaling channel.
+
+**`Param`**
+
 #### Type declaration
 
 ▸ (`signal`): `void`
+
+Fired when a signal can't be transported internally via the signaling channel.
 
 ##### Parameters
 
@@ -180,7 +224,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:353](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L353)
+[src/index.ts:422](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L422)
 
 ___
 
@@ -188,9 +232,15 @@ ___
 
 • **signaling-state-change**: (`state`: `RTCSignalingState`) => `void`
 
+Fired when the RTCPeerConnection's signalingState changes.
+
+**`Param`**
+
 #### Type declaration
 
 ▸ (`state`): `void`
+
+Fired when the RTCPeerConnection's signalingState changes.
 
 ##### Parameters
 
@@ -204,4 +254,4 @@ ___
 
 #### Defined in
 
-[src/index.ts:356](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L356)
+[src/index.ts:440](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L440)

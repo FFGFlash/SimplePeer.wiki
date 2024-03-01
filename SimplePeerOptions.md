@@ -4,25 +4,33 @@
 
 ### Properties
 
-- [answerTimeout](../wiki/SimplePeerOptions#answertimeout)
 - [rtc](../wiki/SimplePeerOptions#rtc)
+- [timeout](../wiki/SimplePeerOptions#timeout)
 
 ## Properties
-
-### answerTimeout
-
-• `Optional` **answerTimeout**: `number`
-
-#### Defined in
-
-[src/index.ts:19](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L19)
-
-___
 
 ### rtc
 
 • `Optional` **rtc**: `RTCConfiguration`
 
+Configuration options for the RTCPeerConnection.
+
+[MDN Reference](https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/RTCPeerConnection)
+
 #### Defined in
 
-[src/index.ts:18](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L18)
+[src/index.ts:23](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L23)
+
+___
+
+### timeout
+
+• `Optional` **timeout**: `number`
+
+Configure how long we should wait before giving up on a failed connection.
+
+If 0 is provided then never give up the connection.
+
+#### Defined in
+
+[src/index.ts:29](https://github.com/FFGFlash/SimplePeer/blob/66a5182/src/index.ts#L29)
