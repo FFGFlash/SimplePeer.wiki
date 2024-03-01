@@ -19,7 +19,7 @@ Configuration options for the RTCPeerConnection.
 
 #### Defined in
 
-[src/index.ts:23](https://github.com/FFGFlash/SimplePeer/blob/7f0da5c/src/index.ts#L23)
+[src/index.ts:23](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L23)
 
 ___
 
@@ -27,10 +27,10 @@ ___
 
 • `Optional` **timeout**: `number`
 
-Configure how long we should wait before giving up on a failed connection.
+Configure how long to wait before closing the RTCPeerConnection.
 
-If 0 is provided then never give up the connection.
+If 0 is provided then never close the connection.
 
 #### Defined in
 
-[src/index.ts:29](https://github.com/FFGFlash/SimplePeer/blob/7f0da5c/src/index.ts#L29)
+[src/index.ts:29](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L29)
