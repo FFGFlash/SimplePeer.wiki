@@ -23,4 +23,4 @@
 
 #### Defined in
 
-[src/index.ts:346](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L346)
+[src/index.ts:346](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L346)

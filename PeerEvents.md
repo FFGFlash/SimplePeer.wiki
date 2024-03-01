@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/index.ts:358](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L358)
+[src/index.ts:358](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L358)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:354](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L354)
+[src/index.ts:354](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L354)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:357](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L357)
+[src/index.ts:357](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L357)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:355](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L355)
+[src/index.ts:355](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L355)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:360](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L360)
+[src/index.ts:360](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L360)
 
 ___
 
@@ -156,7 +156,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:359](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L359)
+[src/index.ts:359](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L359)
 
 ___
 
@@ -180,7 +180,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:353](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L353)
+[src/index.ts:353](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L353)
 
 ___
 
@@ -204,4 +204,4 @@ ___
 
 #### Defined in
 
-[src/index.ts:356](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L356)
+[src/index.ts:356](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L356)

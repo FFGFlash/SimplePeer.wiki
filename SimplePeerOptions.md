@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[src/index.ts:19](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L19)
+[src/index.ts:19](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L19)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[src/index.ts:18](https://github.com/FFGFlash/SimplePeer/blob/cf30c43/src/index.ts#L18)
+[src/index.ts:18](https://github.com/FFGFlash/SimplePeer/blob/19edd98/src/index.ts#L18)
