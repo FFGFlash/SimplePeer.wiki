@@ -44,7 +44,7 @@ Fired when a MediaStream is received.
 
 #### Defined in
 
-[src/index.ts:469](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L469)
+[src/index.ts:484](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L484)
 
 ___
 
@@ -74,7 +74,7 @@ Fired when the signaling channel's readyState changes.
 
 #### Defined in
 
-[src/index.ts:444](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L444)
+[src/index.ts:459](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L459)
 
 ___
 
@@ -104,7 +104,7 @@ Fired when the RTCPeerConnection's connectionState changes.
 
 #### Defined in
 
-[src/index.ts:462](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L462)
+[src/index.ts:477](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L477)
 
 ___
 
@@ -134,7 +134,7 @@ Fired when a RTCDataChannel is created or received.
 
 #### Defined in
 
-[src/index.ts:450](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L450)
+[src/index.ts:465](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L465)
 
 ___
 
@@ -164,7 +164,7 @@ Fired when the RTCPeerConnection's iceConnectionState changes.
 
 #### Defined in
 
-[src/index.ts:481](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L481)
+[src/index.ts:496](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L496)
 
 ___
 
@@ -194,7 +194,7 @@ Fired when a received MediaStream is removed.
 
 #### Defined in
 
-[src/index.ts:475](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L475)
+[src/index.ts:490](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L490)
 
 ___
 
@@ -224,7 +224,7 @@ Fired when a signal can't be transported internally via the signaling channel.
 
 #### Defined in
 
-[src/index.ts:438](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L438)
+[src/index.ts:453](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L453)
 
 ___
 
@@ -254,4 +254,4 @@ Fired when the RTCPeerConnection's signalingState changes.
 
 #### Defined in
 
-[src/index.ts:456](https://github.com/FFGFlash/SimplePeer/blob/27ef7d7/src/index.ts#L456)
+[src/index.ts:471](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L471)
