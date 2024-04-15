@@ -4,6 +4,8 @@
 
 ### Classes
 
+- [ContextError](../wiki/ContextError)
+- [ValueError](../wiki/ValueError)
 - [default](../wiki/default)
 
 ### Interfaces
@@ -13,9 +15,31 @@
 
 ### Type Aliases
 
+- [JSONPrimitive](../wiki/Exports#jsonprimitive)
+- [JSONValue](../wiki/Exports#jsonvalue)
 - [PeerSignal](../wiki/Exports#peersignal)
 
 ## Type Aliases
+
+### JSONPrimitive
+
+Ƭ **JSONPrimitive**: `string` \| `number` \| `boolean` \| ``null`` \| `undefined`
+
+#### Defined in
+
+[src/index.ts:571](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L571)
+
+___
+
+### JSONValue
+
+Ƭ **JSONValue**: [`JSONPrimitive`](../wiki/Exports#jsonprimitive) \| [`JSONValue`](../wiki/Exports#jsonvalue)[] \| \{ `[key: string]`: [`JSONValue`](../wiki/Exports#jsonvalue);  }
+
+#### Defined in
+
+[src/index.ts:572](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L572)
+
+___
 
 ### PeerSignal
 
@@ -23,4 +47,4 @@
 
 #### Defined in
 
-[src/index.ts:461](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L461)
+[src/index.ts:489](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L489)
