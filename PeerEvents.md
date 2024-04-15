@@ -8,6 +8,7 @@
 - [channel-state-change](../wiki/PeerEvents#channel-state-change)
 - [connection-state-change](../wiki/PeerEvents#connection-state-change)
 - [data-channel](../wiki/PeerEvents#data-channel)
+- [error](../wiki/PeerEvents#error)
 - [ice-connection-state-change](../wiki/PeerEvents#ice-connection-state-change)
 - [remove-stream](../wiki/PeerEvents#remove-stream)
 - [signal](../wiki/PeerEvents#signal)
@@ -44,7 +45,7 @@ Fired when a MediaStream is received.
 
 #### Defined in
 
-[src/index.ts:496](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L496)
+[src/index.ts:504](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L504)
 
 ___
 
@@ -74,7 +75,7 @@ Fired when the signaling channel's readyState changes.
 
 #### Defined in
 
-[src/index.ts:471](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L471)
+[src/index.ts:479](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L479)
 
 ___
 
@@ -104,7 +105,7 @@ Fired when the RTCPeerConnection's connectionState changes.
 
 #### Defined in
 
-[src/index.ts:489](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L489)
+[src/index.ts:497](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L497)
 
 ___
 
@@ -134,7 +135,37 @@ Fired when a RTCDataChannel is created or received.
 
 #### Defined in
 
-[src/index.ts:477](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L477)
+[src/index.ts:485](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L485)
+
+___
+
+### error
+
+• **error**: (`error`: `Error`) => `void`
+
+Fired when an error occurs.
+
+**`Param`**
+
+#### Type declaration
+
+▸ (`error`): `void`
+
+Fired when an error occurs.
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `error` | `Error` |
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[src/index.ts:522](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L522)
 
 ___
 
@@ -164,7 +195,7 @@ Fired when the RTCPeerConnection's iceConnectionState changes.
 
 #### Defined in
 
-[src/index.ts:508](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L508)
+[src/index.ts:516](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L516)
 
 ___
 
@@ -194,7 +225,7 @@ Fired when a received MediaStream is removed.
 
 #### Defined in
 
-[src/index.ts:502](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L502)
+[src/index.ts:510](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L510)
 
 ___
 
@@ -224,7 +255,7 @@ Fired when a signal can't be transported internally via the signaling channel.
 
 #### Defined in
 
-[src/index.ts:465](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L465)
+[src/index.ts:473](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L473)
 
 ___
 
@@ -254,4 +285,4 @@ Fired when the RTCPeerConnection's signalingState changes.
 
 #### Defined in
 
-[src/index.ts:483](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L483)
+[src/index.ts:491](https://github.com/FFGFlash/SimplePeer/blob/4241e3d/src/index.ts#L491)
