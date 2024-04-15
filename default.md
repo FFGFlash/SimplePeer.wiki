@@ -16,6 +16,7 @@
 
 - [#candidates](../wiki/default##candidates)
 - [#channelQueue](../wiki/default##channelqueue)
+- [#dataChannels](../wiki/default##datachannels)
 - [#ignoringOffer](../wiki/default##ignoringoffer)
 - [#isSettingRemoteAnswerPending](../wiki/default##issettingremoteanswerpending)
 - [#makingOffer](../wiki/default##makingoffer)
@@ -50,6 +51,7 @@
 - [createDataChannel](../wiki/default#createdatachannel)
 - [emit](../wiki/default#emit)
 - [eventNames](../wiki/default#eventnames)
+- [getDataChannel](../wiki/default#getdatachannel)
 - [handleAddStream](../wiki/default#handleaddstream)
 - [handleChannelStateChange](../wiki/default#handlechannelstatechange)
 - [handleClose](../wiki/default#handleclose)
@@ -95,7 +97,7 @@ EventEmitter\&lt;PeerEvents\&gt;.constructor
 
 #### Defined in
 
-[src/index.ts:52](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L52)
+[src/index.ts:53](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L53)
 
 ## Properties
 
@@ -116,6 +118,16 @@ ___
 #### Defined in
 
 [src/index.ts:41](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L41)
+
+___
+
+### #dataChannels
+
+• `Private` **#dataChannels**: `Record`\<`string`, `RTCDataChannel`\> = `{}`
+
+#### Defined in
+
+[src/index.ts:48](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L48)
 
 ___
 
@@ -262,7 +274,7 @@ Whether the signaling channel's readyState is open
 
 #### Defined in
 
-[src/index.ts:225](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L225)
+[src/index.ts:237](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L237)
 
 ___
 
@@ -278,7 +290,7 @@ Whether the RTCPeerConnection's signalingState is not closed
 
 #### Defined in
 
-[src/index.ts:211](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L211)
+[src/index.ts:223](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L223)
 
 ___
 
@@ -296,7 +308,7 @@ If the peer is polite it will concede when a signal collision occurs
 
 #### Defined in
 
-[src/index.ts:234](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L234)
+[src/index.ts:246](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L246)
 
 ___
 
@@ -310,7 +322,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:246](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L246)
+[src/index.ts:258](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L258)
 
 ___
 
@@ -326,7 +338,7 @@ Whether the RTCPeerConnection's signalingState is stable
 
 #### Defined in
 
-[src/index.ts:218](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L218)
+[src/index.ts:230](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L230)
 
 ___
 
@@ -342,7 +354,7 @@ An array of incoming MediaStream names
 
 #### Defined in
 
-[src/index.ts:204](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L204)
+[src/index.ts:216](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L216)
 
 ___
 
@@ -358,7 +370,7 @@ An array of incoming MediaStreams
 
 #### Defined in
 
-[src/index.ts:197](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L197)
+[src/index.ts:209](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L209)
 
 ## Methods
 
@@ -379,7 +391,7 @@ An array of incoming MediaStreams
 
 #### Defined in
 
-[src/index.ts:142](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L142)
+[src/index.ts:154](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L154)
 
 ___
 
@@ -400,7 +412,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:77](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L77)
+[src/index.ts:78](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L78)
 
 ___
 
@@ -455,7 +467,7 @@ Add a MediaStream to the RTCPeerConnection for streaming audio and video.
 
 #### Defined in
 
-[src/index.ts:129](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L129)
+[src/index.ts:141](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L141)
 
 ___
 
@@ -471,7 +483,7 @@ Close the RTCPeerConnection
 
 #### Defined in
 
-[src/index.ts:103](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L103)
+[src/index.ts:104](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L104)
 
 ___
 
@@ -491,7 +503,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:390](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L390)
+[src/index.ts:402](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L402)
 
 ___
 
@@ -516,7 +528,7 @@ Creates a new data channel with the given label for streaming data across the We
 
 #### Defined in
 
-[src/index.ts:68](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L68)
+[src/index.ts:69](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L69)
 
 ___
 
@@ -547,7 +559,7 @@ EventEmitter.emit
 
 #### Defined in
 
-[src/index.ts:238](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L238)
+[src/index.ts:250](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L250)
 
 ___
 
@@ -572,6 +584,30 @@ node_modules/eventemitter3/index.d.ts:15
 
 ___
 
+### getDataChannel
+
+▸ **getDataChannel**(`label`): `RTCDataChannel`
+
+Retrieve the RTCDataChannel with the given label.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `label` | `string` | The label of the data channel to retrieve |
+
+#### Returns
+
+`RTCDataChannel`
+
+The RTCDataChannel with the given label
+
+#### Defined in
+
+[src/index.ts:115](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L115)
+
+___
+
 ### handleAddStream
 
 ▸ **handleAddStream**(`newStream`, `local?`): `void`
@@ -589,7 +625,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:160](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L160)
+[src/index.ts:172](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L172)
 
 ___
 
@@ -609,7 +645,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:368](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L368)
+[src/index.ts:375](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L375)
 
 ___
 
@@ -623,7 +659,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:109](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L109)
+[src/index.ts:119](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L119)
 
 ___
 
@@ -643,7 +679,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:307](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L307)
+[src/index.ts:319](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L319)
 
 ___
 
@@ -663,7 +699,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:372](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L372)
+[src/index.ts:379](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L379)
 
 ___
 
@@ -683,7 +719,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:384](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L384)
+[src/index.ts:396](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L396)
 
 ___
 
@@ -697,7 +733,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:344](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L344)
+[src/index.ts:356](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L356)
 
 ___
 
@@ -718,7 +754,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:177](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L177)
+[src/index.ts:189](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L189)
 
 ___
 
@@ -740,7 +776,7 @@ Processes the signals received from the signaling server.
 
 #### Defined in
 
-[src/index.ts:257](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L257)
+[src/index.ts:269](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L269)
 
 ___
 
@@ -760,7 +796,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:313](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L313)
+[src/index.ts:325](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L325)
 
 ___
 
@@ -935,7 +971,7 @@ Open the RTCPeerConnection and begin negotiation.
 
 #### Defined in
 
-[src/index.ts:86](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L86)
+[src/index.ts:87](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L87)
 
 ___
 
@@ -1020,7 +1056,7 @@ This will stop local and remote playback.
 
 #### Defined in
 
-[src/index.ts:155](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L155)
+[src/index.ts:167](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L167)
 
 ___
 
@@ -1040,7 +1076,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:362](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L362)
+[src/index.ts:369](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L369)
 
 ___
 
@@ -1054,7 +1090,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:332](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L332)
+[src/index.ts:344](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L344)
 
 ___
 
@@ -1068,4 +1104,4 @@ ___
 
 #### Defined in
 
-[src/index.ts:338](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L338)
+[src/index.ts:350](https://github.com/FFGFlash/SimplePeer/blob/a9a9da9/src/index.ts#L350)
