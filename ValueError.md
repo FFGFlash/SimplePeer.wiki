@@ -47,7 +47,7 @@ Error.constructor
 
 #### Defined in
 
-[src/index.ts:559](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L559)
+[src/index.ts:577](https://github.com/FFGFlash/SimplePeer/blob/7253442/src/index.ts#L577)
 
 ## Properties
 

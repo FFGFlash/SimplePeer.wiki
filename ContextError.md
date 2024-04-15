@@ -51,7 +51,7 @@ Error.constructor
 
 #### Defined in
 
-[src/index.ts:580](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L580)
+[src/index.ts:598](https://github.com/FFGFlash/SimplePeer/blob/7253442/src/index.ts#L598)
 
 ## Properties
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:578](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L578)
+[src/index.ts:596](https://github.com/FFGFlash/SimplePeer/blob/7253442/src/index.ts#L596)
 
 ___
 

@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[src/index.ts:571](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L571)
+[src/index.ts:589](https://github.com/FFGFlash/SimplePeer/blob/7253442/src/index.ts#L589)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:572](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L572)
+[src/index.ts:590](https://github.com/FFGFlash/SimplePeer/blob/7253442/src/index.ts#L590)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[src/index.ts:489](https://github.com/FFGFlash/SimplePeer/blob/45e3d4f/src/index.ts#L489)
+[src/index.ts:507](https://github.com/FFGFlash/SimplePeer/blob/7253442/src/index.ts#L507)
